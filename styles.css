@@ -233,7 +233,7 @@ h3 { font-family: var(--display); font-weight: 400; letter-spacing: -0.02em; }
 .venture:hover figure img { transform: scale(1.06); }
 .venture figure::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(0deg, rgba(13, 43, 33, 0.8) 0%, rgba(13, 43, 33, 0.28) 45%, rgba(13, 43, 33, 0) 65%); }
 .venture .status { position: absolute; top: 16px; left: 16px; z-index: 2; padding: 7px 11px; background: rgba(240, 245, 242, 0.92); color: var(--forest); border-radius: 999px; font-size: 12px; font-weight: 500; }
-.venture .text { position: absolute; left: 22px; right: 22px; bottom: 22px; z-index: 2; display: flex; flex-direction: column; gap: 6px; color: var(--band-fg); }
+.venture .text { position: absolute; left: 22px; right: 22px; top: calc(100% - 22px - 7.5rem); z-index: 2; display: flex; flex-direction: column; gap: 6px; color: var(--band-fg); }
 .venture .nm { font-family: var(--display); font-weight: 400; font-size: clamp(22px, 2vw, 28px); line-height: 1.1; letter-spacing: -0.02em; }
 .venture .tg { font-size: 14.5px; line-height: 1.45; color: var(--band-fg-2); }
 .venture .dm { font-size: 13px; font-weight: 500; color: var(--sage); margin-top: 4px; }
